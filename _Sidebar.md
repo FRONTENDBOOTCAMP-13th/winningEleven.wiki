@@ -1,6 +1,5 @@
 ## 기획문서
 - 스토리 보드
-- 요구사항 명세서  
 
 ## 팀 규칙
 - [팀 규칙](https://github.com/FRONTENDBOOTCAMP-13th/winningEleven/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
