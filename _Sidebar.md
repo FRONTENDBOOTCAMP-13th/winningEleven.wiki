@@ -1,6 +1,3 @@
-## 기획문서
-- 스토리 보드
-
 ## 팀 규칙
 - [팀 규칙](https://github.com/FRONTENDBOOTCAMP-13th/winningEleven/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/winningEleven/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
